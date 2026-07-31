@@ -1,0 +1,8 @@
+# OpenSpec project config
+# 'context' is injected into all artifact instructions (propose/specs/design/tasks).
+schema: spec-driven
+context: |
+  Servidor MCP (Python) para extraccion, estructuracion y exportacion de datos desde documentos PDF/DOCX/XLSX (facturas, contratos, formularios).
+  Stack: mcp SDK, pdfplumber, PyMuPDF, python-docx, openpyxl, pandas, Claude API (OCR/estructuracion), python-dotenv.
+  Estructura: server.py, tools/, utils/. Cliente: Claude Desktop / cualquier cliente MCP.
+  Constraint MCP: validar inputs de las tools; no exponer rutas de archivo del host sin control.
